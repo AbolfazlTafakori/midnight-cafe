@@ -1,0 +1,26 @@
+{
+  "name": "midnight-cafe-desktop",
+  "version": "7.0.0",
+  "description": "کافه نیمه‌شب (Midnight Cafe) — Windows Desktop Edition",
+  "author": "Midnight Cafe Studio",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "assets": "node scripts/generateAssets.mjs",
+    "prepare-runtime": "node scripts/prepareRuntime.mjs",
+    "start": "npm run prepare-runtime && electron .",
+    "pack": "npm run assets && npm run prepare-runtime && electron-builder --dir",
+    "dist:win": "npm run assets && npm run prepare-runtime && electron-builder --win nsis --x64 --config electron-builder.yml && node scripts/publishRelease.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "electron": "^33.3.1",
+    "electron-builder": "^25.1.8",
+    "rcedit": "^5.0.2"
+  }
+}

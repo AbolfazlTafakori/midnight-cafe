@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stopColor="#F59E0B" />
+      <stop offset="100%" stopColor="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#090D16" />
+  <!-- Steam curls -->
+  <path d="M26 18 Q23 12 27 8 Q30 5 28 2" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round" opacity="0.8" />
+  <path d="M34 19 Q31 13 35 9 Q38 6 36 3" fill="none" stroke="#FDE68A" stroke-width="2.5" stroke-linecap="round" opacity="0.8" />
+  <!-- Cup body -->
+  <path d="M16 24 L20 48 Q21 54 32 54 Q43 54 44 48 L48 24 Z" fill="url(#cupGrad)" />
+  <!-- Rim -->
+  <ellipse cx="32" cy="24" rx="16" ry="4" fill="#FEF3C7" />
+  <ellipse cx="32" cy="24" rx="13" ry="2.8" fill="#451A03" />
+  <!-- Handle -->
+  <path d="M46 28 C55 28 55 42 43 42" fill="none" stroke="url(#cupGrad)" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Crescent moon mark -->
+  <path d="M30 32 A5 5 0 0 0 35 41 A6 6 0 1 1 30 32 Z" fill="#FFFBEB" opacity="0.9" />
+</svg>

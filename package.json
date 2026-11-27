@@ -1,0 +1,20 @@
+{
+  "name": "midnight-cafe-monorepo",
+  "version": "7.0.0",
+  "description": "کافه نیمه‌شب (Midnight Cafe) — Commercial Cozy Barista Game (Web, Windows .exe & Offline Android .apk)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix frontend",
+    "build:win": "npm run build --prefix frontend && npm run dist:win --prefix desktop",
+    "build:android": "node frontend/scripts/buildAndroid.mjs",
+    "build:all": "npm run build:win && npm run build:android",
+    "test": "npm run test --prefix backend && npm run test --prefix frontend",
+    "test:backend": "npm run test --prefix backend",
+    "test:frontend": "npm run test --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

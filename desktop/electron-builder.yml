@@ -1,0 +1,43 @@
+appId: com.midnightcafe.desktop
+productName: Midnight Cafe
+copyright: Copyright © 2026 Midnight Cafe Studio
+directories:
+  output: dist
+  buildResources: build
+files:
+  - main.js
+  - preload.cjs
+  - backend-src/**/*
+  - package.json
+extraResources:
+  - from: ../frontend/dist
+    to: frontend-dist
+asar: true
+afterPack: scripts/afterPack.cjs
+forceCodeSigning: false
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  artifactName: Midnight-Cafe-Setup-${version}.${ext}
+  requestedExecutionLevel: asInvoker
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: کافه نیمه‌شب
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeader: build/installerHeader.bmp
+  installerSidebar: build/installerSidebar.bmp
+  include: build/installer.nsh
+  installerLanguages:
+    - en_US
+  unicode: true
